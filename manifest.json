@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.8.14.7",
-  "notes": "No functional changes; version-only release to test update delivery.",
+  "version": "1.8.15.8",
+  "notes": "Discora BETA 1.8.15.8",
   "packages": [
     {
       "type": "patch",
-      "from_version": "1.8.14.6",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.14.7/Discora-BETA-1.8.14.7-from-1.8.14.6-Patch.zip",
-      "sha256": "460aed3b315ba6a0b98714b1a9abe4d2484b1bed90d42cf55848b8824c7ee66a"
+      "from_version": "1.8.14.7",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.15.8/Discora-BETA-1.8.15.8-from-1.8.14.7-Patch.zip",
+      "sha256": "b822a0abe41f0d3a8bc50ed198bc0086e40f9b1173d603463ecc3a2a087c9808"
     },
     {
       "type": "installer",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.14.7/Discora-BETA-1.8.14.7-Setup.exe",
-      "sha256": "84605887d00cb88b73cc2b7f3f4ba47f1551b6d073b3cbeeabfab59b9771f90c"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.15.8/Discora-BETA-1.8.15.8-Setup.exe",
+      "sha256": "36763f2d9fe1de32975c673bdedd2dec634419a194e107b0d32a8c1a7dbcc5a9"
     }
   ]
 }
