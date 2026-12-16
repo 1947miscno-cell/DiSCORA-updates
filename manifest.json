@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.7.9.4",
-  "notes": "Improved release deduplication, YouTube catalog filtering, artist aliases, missing artwork and date lookup, and issue reporting.",
+  "version": "1.7.10.4",
+  "notes": "Improved updater restart reliability, failure recovery, and update diagnostics; includes the 1.6.8.3 catalog and metadata improvements.",
   "packages": [
     {
       "type": "patch",
       "from_version": "1.6.8.3",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.9.4/Discora-BETA-1.7.9.4-from-1.6.8.3-Patch.zip",
-      "sha256": "004a633388681741750db94b5648a60574b794cd99bd4038933964c2eda145c0"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.10.4/Discora-BETA-1.7.10.4-from-1.6.8.3-Patch.zip",
+      "sha256": "3830f22db0778a65a6eb5313fd828c9f31b889c17786bd899a0d3280e56c8531"
     },
     {
       "type": "installer",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.9.4/Discora-BETA-1.7.9.4-Setup.exe",
-      "sha256": "3ebb6d8d90fe192bd9b3ae44f9e6f38fdd80164e08e1c063f8e63ec732a7a83f"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.10.4/Discora-BETA-1.7.10.4-Setup.exe",
+      "sha256": "f01af26b4222043c531a0f8d3fd06569bd89ab6c7964dc9a3037492fe64c7a92"
     }
   ]
 }
