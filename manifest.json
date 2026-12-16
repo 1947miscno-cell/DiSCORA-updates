@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.7.10.4",
-  "notes": "Improved updater restart reliability, failure recovery, and update diagnostics; includes the 1.6.8.3 catalog and metadata improvements.",
+  "version": "1.8.14.7",
+  "notes": "No functional changes; version-only release to test update delivery.",
   "packages": [
     {
       "type": "patch",
-      "from_version": "1.6.8.3",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.10.4/Discora-BETA-1.7.10.4-from-1.6.8.3-Patch.zip",
-      "sha256": "3830f22db0778a65a6eb5313fd828c9f31b889c17786bd899a0d3280e56c8531"
+      "from_version": "1.8.14.6",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.14.7/Discora-BETA-1.8.14.7-from-1.8.14.6-Patch.zip",
+      "sha256": "460aed3b315ba6a0b98714b1a9abe4d2484b1bed90d42cf55848b8824c7ee66a"
     },
     {
       "type": "installer",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.10.4/Discora-BETA-1.7.10.4-Setup.exe",
-      "sha256": "f01af26b4222043c531a0f8d3fd06569bd89ab6c7964dc9a3037492fe64c7a92"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.14.7/Discora-BETA-1.8.14.7-Setup.exe",
+      "sha256": "84605887d00cb88b73cc2b7f3f4ba47f1551b6d073b3cbeeabfab59b9771f90c"
     }
   ]
 }
