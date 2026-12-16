@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "version": "1.7.9.4",
+  "notes": "Improved release deduplication, YouTube catalog filtering, artist aliases, missing artwork and date lookup, and issue reporting.",
+  "packages": [
+    {
+      "type": "patch",
+      "from_version": "1.6.8.3",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.9.4/Discora-BETA-1.7.9.4-from-1.6.8.3-Patch.zip",
+      "sha256": "004a633388681741750db94b5648a60574b794cd99bd4038933964c2eda145c0"
+    },
+    {
+      "type": "installer",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.7.9.4/Discora-BETA-1.7.9.4-Setup.exe",
+      "sha256": "3ebb6d8d90fe192bd9b3ae44f9e6f38fdd80164e08e1c063f8e63ec732a7a83f"
+    }
+  ]
+}
