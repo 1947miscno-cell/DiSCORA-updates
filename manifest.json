@@ -1,19 +1,31 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "1.8.15.8",
-  "notes": "Discora BETA 1.8.15.8",
+  "version": "1.8.16.8",
+  "notes": "Restart reliability fix; direct patches for BETA 1.8.14.6, 1.8.14.7, and 1.8.15.8.",
   "packages": [
     {
       "type": "patch",
+      "from_version": "1.8.14.6",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.16.8/Discora-BETA-1.8.16.8-from-1.8.14.6-Patch.zip",
+      "sha256": "b5f30df31a9223a9659877f1c70e5a97b9f34f89aeb00fb4b9226eb1be51623b"
+    },
+    {
+      "type": "patch",
       "from_version": "1.8.14.7",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.15.8/Discora-BETA-1.8.15.8-from-1.8.14.7-Patch.zip",
-      "sha256": "b822a0abe41f0d3a8bc50ed198bc0086e40f9b1173d603463ecc3a2a087c9808"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.16.8/Discora-BETA-1.8.16.8-from-1.8.14.7-Patch.zip",
+      "sha256": "84ac04575b12b677b4c3c7195d665e3964e40c3578951acf083e8748cf78facf"
+    },
+    {
+      "type": "patch",
+      "from_version": "1.8.15.8",
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.16.8/Discora-BETA-1.8.16.8-from-1.8.15.8-Patch.zip",
+      "sha256": "95bee8d3b01c035082d678772263f26a5c4b020fd22381e71445ea58eb48cd64"
     },
     {
       "type": "installer",
-      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.15.8/Discora-BETA-1.8.15.8-Setup.exe",
-      "sha256": "36763f2d9fe1de32975c673bdedd2dec634419a194e107b0d32a8c1a7dbcc5a9"
+      "url": "https://github.com/1947miscno-cell/DiSCORA-updates/releases/download/v1.8.16.8/Discora-BETA-1.8.16.8-Setup.exe",
+      "sha256": "950126764ad2ecc0ff51deb52a9d512932aabe2989e511e5ffe6fa9911bf0518"
     }
   ]
 }
